@@ -1,0 +1,11 @@
+{
+  "title": "Civlen",
+  "description": "Helps Pune residents report civic issues, track recurring neighborhood problems, and explore AI-powered safety insights to support safer, better-maintained communities.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
